@@ -11,7 +11,7 @@ This repository contains the common community health files for Upptime projects.
 
 ## 🎁 Contributing
 
-This repository is for Upptime's community health files. We love contributions, so please read our [Contributing Guidelines](https://github.com/upptime/.github/blob/master/CONTRIBUTING.md) and [Code of Conduct](https://github.com/upptime/.github/blob/master/CODE_OF_CONDUCT.md) and open an issue or make a pull request!
+This repository is for Upptime's community health files. We love contributions, so please read our [Contributing Guidelines](https://github.com/upptime/.github/blob/main/CONTRIBUTING.md) and [Code of Conduct](https://github.com/upptime/.github/blob/main/CODE_OF_CONDUCT.md) and open an issue or make a pull request!
 
 ### Issues
 
